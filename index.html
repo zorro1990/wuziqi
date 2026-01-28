@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>五子棋</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>五子棋</h1>
+        
+        <div class="controls">
+            <div class="difficulty-section">
+                <label>难度：</label>
+                <select id="difficulty">
+                    <option value="easy">简单</option>
+                    <option value="medium" selected>中等</option>
+                    <option value="hard">困难</option>
+                </select>
+            </div>
+            
+            <button id="restart" class="btn">重新开始</button>
+            <button id="undo" class="btn">悔棋</button>
+        </div>
+        
+        <div class="status" id="status">黑棋先行</div>
+        
+        <div id="board" class="board"></div>
+        
+        <div id="winner" class="winner hidden">
+            <div class="winner-content">
+                <h2 id="winner-text">游戏结束</h2>
+                <button id="play-again" class="btn">再来一局</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="ai.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
